@@ -32,6 +32,10 @@ The exhibition provided an opportunity to share knowledge, communicate technical
 - Educational content about tourism data analysis.
 - Public awareness presentation at the university exhibition.
 
+## Awareness Poster
+
+[View Athar Tourism Awareness Poster](Athar-Tourism-Awareness-Poster.pdf)
+
 ## Project Information
 
 **University:** Umm Al-Qura University  
