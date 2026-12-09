@@ -26,6 +26,10 @@ During the exhibition, our team presented an educational poster and discussed ho
 
 The exhibition provided an opportunity to share knowledge, communicate technical concepts to visitors, and promote awareness of data management practices.
 
+### Exhibition Photo
+
+![Athar Tourism Exhibition](Exhibition-Photos.jpeg)
+
 ## Project Deliverables
 
 - Business Intelligence and Analytics awareness poster.
